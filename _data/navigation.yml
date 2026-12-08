@@ -8,6 +8,9 @@ header:
   - title: "Données"
     url: "/data/"
     key: "data"
+  - title: "Observatoire"
+    url: "/observatoire/"
+    key: "observatoire"
   - title: "L'équipe"
     url: "/team/"
     key: "team"
@@ -17,3 +20,4 @@ header:
   - title: "Contact"
     url: "/contact/"
     key: "contact"
+
